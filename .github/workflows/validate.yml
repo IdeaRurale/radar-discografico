@@ -1,0 +1,20 @@
+name: Valida i dati
+
+on:
+  push:
+    paths: ["data/**", "tests/**", "schema/**"]
+  pull_request:
+    paths: ["data/**", "tests/**", "schema/**"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test tests/validate.test.mjs
+      - run: node tests/validate.mjs

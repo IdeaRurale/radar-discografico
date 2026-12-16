@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "albums": [
+    {
+      "id": "hiroshi-yoshimura-green-1986",
+      "date": "2026-12-16",
+      "artist": "Hiroshi Yoshimura",
+      "title": "Green",
+      "year": 1986,
+      "genre": "Ambient",
+      "spotify_url": "https://open.spotify.com/search/Hiroshi%20Yoshimura%20Green",
+      "cover_url": null,
+      "accent": "#5FAF6B",
+      "review": "Tessiture lente e luminose: un ambient fatto per abitare una stanza.",
+      "curiosity": "Pensato come musica ambientale, da vivere più che da ascoltare."
+    }
+  ]
+}

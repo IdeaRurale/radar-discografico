@@ -1,0 +1,8 @@
+# Archivio Radar discografico
+
+Elenco degli album del giorno, dal più recente. Il dato di riferimento è `data/archive.json`:
+questa pagina è una vista leggibile che viene aggiornata insieme ad esso.
+
+| Data | Artista | Titolo | Anno | Genere |
+|---|---|---|---|---|
+| 2026-12-16 | Hiroshi Yoshimura | Green | 1986 | Ambient |

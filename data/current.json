@@ -1,22 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T07:05:00Z",
+  "updated_at": "2026-12-17T08:40:48.038Z",
   "album_of_the_day": {
-    "id": "hiroshi-yoshimura-green-1986",
-    "date": "2026-12-16",
-    "artist": "Hiroshi Yoshimura",
-    "title": "Green",
-    "year": 1986,
-    "genre": "Ambient",
-    "spotify_url": "https://open.spotify.com/search/Hiroshi%20Yoshimura%20Green",
+    "id": "portishead-dummy-1994",
+    "date": "2026-12-17",
+    "artist": "Portishead",
+    "title": "Dummy",
+    "year": 1994,
+    "genre": "Trip hop, downtempo",
+    "spotify_url": "https://open.spotify.com/album/3539EbNgIdEDGBKkUf4wno",
     "cover_url": null,
-    "accent": "#5FAF6B",
-    "review": "Tessiture lente e luminose: un ambient fatto per abitare una stanza.",
-    "curiosity": "Pensato come musica ambientale, da vivere più che da ascoltare."
+    "accent": "#253E64",
+    "review": "Ritmi lenti, campioni jazz e la voce fragile di Beth Gibbons: noir in musica.",
+    "curiosity": "La copertina è un fotogramma del corto To Kill a Dead Man della band."
   },
   "friday_releases": {
     "week_of": "2026-12-11",
     "items": []
   },
-  "recent": []
+  "recent": [
+    {
+      "id": "hiroshi-yoshimura-green-1986",
+      "date": "2026-12-16",
+      "artist": "Hiroshi Yoshimura",
+      "title": "Green",
+      "spotify_url": "https://open.spotify.com/album/07KJ48Y7pbXvz3Q4H44GZl"
+    }
+  ]
 }

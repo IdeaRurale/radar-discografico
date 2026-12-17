@@ -13,6 +13,19 @@
       "accent": "#5FAF6B",
       "review": "Tessiture lente e luminose: un ambient fatto per abitare una stanza.",
       "curiosity": "Pensato come musica ambientale, da vivere più che da ascoltare."
+    },
+    {
+      "id": "portishead-dummy-1994",
+      "date": "2026-12-17",
+      "artist": "Portishead",
+      "title": "Dummy",
+      "year": 1994,
+      "genre": "Trip hop, downtempo",
+      "spotify_url": "https://open.spotify.com/album/3539EbNgIdEDGBKkUf4wno",
+      "cover_url": null,
+      "accent": "#253E64",
+      "review": "Ritmi lenti, campioni jazz e la voce fragile di Beth Gibbons: noir in musica.",
+      "curiosity": "La copertina è un fotogramma del corto To Kill a Dead Man della band."
     }
   ]
 }

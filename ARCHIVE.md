@@ -5,4 +5,5 @@ questa pagina è una vista leggibile che viene aggiornata insieme ad esso.
 
 | Data | Artista | Titolo | Anno | Genere |
 |---|---|---|---|---|
+| 2026-12-17 | Portishead | Dummy | 1994 | Trip hop, downtempo |
 | 2026-12-16 | Hiroshi Yoshimura | Green | 1986 | Ambient |

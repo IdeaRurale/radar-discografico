@@ -26,6 +26,19 @@
       "accent": "#253E64",
       "review": "Ritmi lenti, campioni jazz e la voce fragile di Beth Gibbons: noir in musica.",
       "curiosity": "La copertina è un fotogramma del corto To Kill a Dead Man della band."
+    },
+    {
+      "id": "ryuichi-sakamoto-async-2017",
+      "date": "2026-12-18",
+      "artist": "Ryuichi Sakamoto",
+      "title": "async",
+      "year": 2017,
+      "genre": "Ambient, elettroacustica",
+      "spotify_url": "https://open.spotify.com/album/3Kd4OGkyOjvB4P1j8bVJ2A",
+      "cover_url": null,
+      "accent": "#68765B",
+      "review": "Pianoforte, rumori e tessiture elettroniche: una fragile poesia del suono.",
+      "curiosity": "Immaginato come colonna sonora di un film inesistente di Tarkovskij."
     }
   ]
 }

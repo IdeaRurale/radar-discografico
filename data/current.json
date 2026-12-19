@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:41:26.821Z",
+  "updated_at": "2026-12-19T13:41:43.767Z",
   "album_of_the_day": {
     "id": "charles-mingus-the-black-saint-and-the-sinner-lady-1963",
     "date": "2026-12-19",
@@ -15,8 +15,44 @@
     "curiosity": "I quattro brani sono organizzati come movimenti di danza."
   },
   "friday_releases": {
-    "week_of": "2026-12-11",
-    "items": []
+    "week_of": "2026-12-18",
+    "items": [
+      {
+        "id": "pharakami-sanders-wave-of-kool-air-2026",
+        "artist": "Pharakami Sanders",
+        "title": "Wave Of Kool Air",
+        "genre": "Footwork, jazz elettronico",
+        "spotify_url": "https://open.spotify.com/search/Pharakami%20Sanders%20Wave%20Of%20Kool%20Air"
+      },
+      {
+        "id": "mare-immobile-pallette-if-i-fade-let-it-be-quiet-2026",
+        "artist": "mare immobile + Pallette",
+        "title": "If I Fade, Let It Be Quiet",
+        "genre": "Ambient, drone",
+        "spotify_url": "https://open.spotify.com/search/mare%20immobile%20%2B%20Pallette%20If%20I%20Fade%2C%20Let%20It%20Be%20Quiet"
+      },
+      {
+        "id": "knife-into-your-nightmare-2026",
+        "artist": "Knife",
+        "title": "Into Your Nightmare",
+        "genre": "Speed metal, black metal",
+        "spotify_url": "https://open.spotify.com/search/Knife%20Into%20Your%20Nightmare"
+      },
+      {
+        "id": "sebby-kowal-spacious-2026",
+        "artist": "Sebby Kowal",
+        "title": "Spacious",
+        "genre": "Ambient, dub",
+        "spotify_url": "https://open.spotify.com/search/Sebby%20Kowal%20Spacious"
+      },
+      {
+        "id": "anne-tapt-a-gentle-glow-2026",
+        "artist": "Anne Tapt",
+        "title": "A Gentle Glow",
+        "genre": "Black metal atmosferico",
+        "spotify_url": "https://open.spotify.com/search/Anne%20Tapt%20A%20Gentle%20Glow"
+      }
+    ]
   },
   "recent": [
     {

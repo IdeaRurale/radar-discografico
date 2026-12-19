@@ -1,24 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:07:25.335Z",
+  "updated_at": "2026-12-19T13:41:26.821Z",
   "album_of_the_day": {
-    "id": "ryuichi-sakamoto-async-2017",
-    "date": "2026-12-18",
-    "artist": "Ryuichi Sakamoto",
-    "title": "async",
-    "year": 2017,
-    "genre": "Ambient, elettroacustica",
-    "spotify_url": "https://open.spotify.com/album/3Kd4OGkyOjvB4P1j8bVJ2A",
+    "id": "charles-mingus-the-black-saint-and-the-sinner-lady-1963",
+    "date": "2026-12-19",
+    "artist": "Charles Mingus",
+    "title": "The Black Saint and the Sinner Lady",
+    "year": 1963,
+    "genre": "Jazz orchestrale, avant-garde",
+    "spotify_url": "https://open.spotify.com/album/5K3hgJYRyL5H40e9a1940R",
     "cover_url": null,
-    "accent": "#68765B",
-    "review": "Pianoforte, rumori e tessiture elettroniche: una fragile poesia del suono.",
-    "curiosity": "Immaginato come colonna sonora di un film inesistente di Tarkovskij."
+    "accent": "#A55B35",
+    "review": "Fiati, ritmi mutevoli e tensione orchestrale: un balletto jazz travolgente.",
+    "curiosity": "I quattro brani sono organizzati come movimenti di danza."
   },
   "friday_releases": {
     "week_of": "2026-12-11",
     "items": []
   },
   "recent": [
+    {
+      "id": "ryuichi-sakamoto-async-2017",
+      "date": "2026-12-18",
+      "artist": "Ryuichi Sakamoto",
+      "title": "async",
+      "spotify_url": "https://open.spotify.com/album/3Kd4OGkyOjvB4P1j8bVJ2A"
+    },
     {
       "id": "portishead-dummy-1994",
       "date": "2026-12-17",

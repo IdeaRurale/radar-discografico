@@ -39,6 +39,19 @@
       "accent": "#68765B",
       "review": "Pianoforte, rumori e tessiture elettroniche: una fragile poesia del suono.",
       "curiosity": "Immaginato come colonna sonora di un film inesistente di Tarkovskij."
+    },
+    {
+      "id": "charles-mingus-the-black-saint-and-the-sinner-lady-1963",
+      "date": "2026-12-19",
+      "artist": "Charles Mingus",
+      "title": "The Black Saint and the Sinner Lady",
+      "year": 1963,
+      "genre": "Jazz orchestrale, avant-garde",
+      "spotify_url": "https://open.spotify.com/album/5K3hgJYRyL5H40e9a1940R",
+      "cover_url": null,
+      "accent": "#A55B35",
+      "review": "Fiati, ritmi mutevoli e tensione orchestrale: un balletto jazz travolgente.",
+      "curiosity": "I quattro brani sono organizzati come movimenti di danza."
     }
   ]
 }

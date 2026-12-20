@@ -52,6 +52,19 @@
       "accent": "#A55B35",
       "review": "Fiati, ritmi mutevoli e tensione orchestrale: un balletto jazz travolgente.",
       "curiosity": "I quattro brani sono organizzati come movimenti di danza."
+    },
+    {
+      "id": "boards-of-canada-music-has-the-right-to-children-1998",
+      "date": "2026-12-20",
+      "artist": "Boards of Canada",
+      "title": "Music Has the Right to Children",
+      "year": 1998,
+      "genre": "IDM, downtempo, ambient",
+      "spotify_url": "https://open.spotify.com/album/1vWnB0hYmluskQuzxwo25a",
+      "cover_url": null,
+      "accent": "#699A91",
+      "review": "Sintetizzatori sbiaditi e ritmi ipnotici evocano ricordi d'infanzia.",
+      "curiosity": "La copertina rielabora una fotografia di famiglia dai volti cancellati."
     }
   ]
 }

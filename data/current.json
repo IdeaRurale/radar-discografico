@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:41:43.767Z",
+  "updated_at": "2026-12-20T07:05:57.150Z",
   "album_of_the_day": {
-    "id": "charles-mingus-the-black-saint-and-the-sinner-lady-1963",
-    "date": "2026-12-19",
-    "artist": "Charles Mingus",
-    "title": "The Black Saint and the Sinner Lady",
-    "year": 1963,
-    "genre": "Jazz orchestrale, avant-garde",
-    "spotify_url": "https://open.spotify.com/album/5K3hgJYRyL5H40e9a1940R",
+    "id": "boards-of-canada-music-has-the-right-to-children-1998",
+    "date": "2026-12-20",
+    "artist": "Boards of Canada",
+    "title": "Music Has the Right to Children",
+    "year": 1998,
+    "genre": "IDM, downtempo, ambient",
+    "spotify_url": "https://open.spotify.com/album/1vWnB0hYmluskQuzxwo25a",
     "cover_url": null,
-    "accent": "#A55B35",
-    "review": "Fiati, ritmi mutevoli e tensione orchestrale: un balletto jazz travolgente.",
-    "curiosity": "I quattro brani sono organizzati come movimenti di danza."
+    "accent": "#699A91",
+    "review": "Sintetizzatori sbiaditi e ritmi ipnotici evocano ricordi d'infanzia.",
+    "curiosity": "La copertina rielabora una fotografia di famiglia dai volti cancellati."
   },
   "friday_releases": {
     "week_of": "2026-12-18",
@@ -56,6 +56,13 @@
   },
   "recent": [
     {
+      "id": "charles-mingus-the-black-saint-and-the-sinner-lady-1963",
+      "date": "2026-12-19",
+      "artist": "Charles Mingus",
+      "title": "The Black Saint and the Sinner Lady",
+      "spotify_url": "https://open.spotify.com/album/5K3hgJYRyL5H40e9a1940R"
+    },
+    {
       "id": "ryuichi-sakamoto-async-2017",
       "date": "2026-12-18",
       "artist": "Ryuichi Sakamoto",
@@ -68,13 +75,6 @@
       "artist": "Portishead",
       "title": "Dummy",
       "spotify_url": "https://open.spotify.com/album/3539EbNgIdEDGBKkUf4wno"
-    },
-    {
-      "id": "hiroshi-yoshimura-green-1986",
-      "date": "2026-12-16",
-      "artist": "Hiroshi Yoshimura",
-      "title": "Green",
-      "spotify_url": "https://open.spotify.com/search/Hiroshi%20Yoshimura%20Green"
     }
   ]
 }

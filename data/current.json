@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T07:05:57.150Z",
+  "updated_at": "2026-12-27T09:49:46.480Z",
   "album_of_the_day": {
-    "id": "boards-of-canada-music-has-the-right-to-children-1998",
-    "date": "2026-12-20",
-    "artist": "Boards of Canada",
-    "title": "Music Has the Right to Children",
-    "year": 1998,
-    "genre": "IDM, downtempo, ambient",
-    "spotify_url": "https://open.spotify.com/album/1vWnB0hYmluskQuzxwo25a",
-    "cover_url": null,
-    "accent": "#699A91",
-    "review": "Sintetizzatori sbiaditi e ritmi ipnotici evocano ricordi d'infanzia.",
-    "curiosity": "La copertina rielabora una fotografia di famiglia dai volti cancellati."
+    "id": "bark-psychosis-hex-1994",
+    "date": "2026-12-27",
+    "artist": "Bark Psychosis",
+    "title": "Hex",
+    "year": 1994,
+    "genre": "Post-rock, ambient, rock sperimentale",
+    "spotify_url": "https://open.spotify.com/album/7j98uMKCZuBQU1SPcrQAxP",
+    "cover_url": "https://i.scdn.co/image/ab67616d0000b27388d4aa0e201581ddc86fdeec",
+    "accent": "#65747C",
+    "review": "Chitarre sospese, pianoforte e silenzi: un viaggio notturno e ipnotico.",
+    "curiosity": "Simon Reynolds usò il termine post-rock recensendo questo disco."
   },
   "friday_releases": {
     "week_of": "2026-12-18",
@@ -56,6 +56,13 @@
   },
   "recent": [
     {
+      "id": "boards-of-canada-music-has-the-right-to-children-1998",
+      "date": "2026-12-20",
+      "artist": "Boards of Canada",
+      "title": "Music Has the Right to Children",
+      "spotify_url": "https://open.spotify.com/album/1vWnB0hYmluskQuzxwo25a"
+    },
+    {
       "id": "charles-mingus-the-black-saint-and-the-sinner-lady-1963",
       "date": "2026-12-19",
       "artist": "Charles Mingus",
@@ -68,13 +75,6 @@
       "artist": "Ryuichi Sakamoto",
       "title": "async",
       "spotify_url": "https://open.spotify.com/album/3Kd4OGkyOjvB4P1j8bVJ2A"
-    },
-    {
-      "id": "portishead-dummy-1994",
-      "date": "2026-12-17",
-      "artist": "Portishead",
-      "title": "Dummy",
-      "spotify_url": "https://open.spotify.com/album/3539EbNgIdEDGBKkUf4wno"
     }
   ]
 }

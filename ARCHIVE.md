@@ -5,6 +5,8 @@ questa pagina è una vista leggibile che viene aggiornata insieme ad esso.
 
 | Data | Artista | Titolo | Anno | Genere |
 |---|---|---|---|---|
+| 2026-12-29 | Inoyamaland | Danzindan-Pojidon | 1983 | Ambient giapponese, elettronica |
+| 2026-12-28 | Talk Talk | Laughing Stock | 1991 | Art rock, post-rock, jazz sperimentale |
 | 2026-12-27 | Bark Psychosis | Hex | 1994 | Post-rock, ambient, rock sperimentale |
 | 2026-12-20 | Boards of Canada | Music Has the Right to Children | 1998 | IDM, downtempo, ambient |
 | 2026-12-19 | Charles Mingus | The Black Saint and the Sinner Lady | 1963 | Jazz orchestrale, avant-garde |

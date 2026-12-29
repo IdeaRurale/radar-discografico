@@ -78,6 +78,32 @@
       "accent": "#65747C",
       "review": "Chitarre sospese, pianoforte e silenzi: un viaggio notturno e ipnotico.",
       "curiosity": "Simon Reynolds usò il termine post-rock recensendo questo disco."
+    },
+    {
+      "id": "talk-talk-laughing-stock-1991",
+      "date": "2026-12-28",
+      "artist": "Talk Talk",
+      "title": "Laughing Stock",
+      "year": 1991,
+      "genre": "Art rock, post-rock, jazz sperimentale",
+      "spotify_url": "https://open.spotify.com/album/7vqMpYHIqqWQQc0IVR03ue",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e867954a7b1096b99f2b287b",
+      "accent": "#BB8196",
+      "review": "Silenzi, organi e improvvisazioni: un disco fragile, imprevedibile e intenso.",
+      "curiosity": "È il quinto e ultimo album in studio dei Talk Talk."
+    },
+    {
+      "id": "inoyamaland-danzindan-pojidon-1983",
+      "date": "2026-12-29",
+      "artist": "Inoyamaland",
+      "title": "Danzindan-Pojidon",
+      "year": 1983,
+      "genre": "Ambient giapponese, elettronica",
+      "spotify_url": "https://open.spotify.com/album/5pOZiyJq4YQcTLkV3TyFjX",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d8b809f5ff0627337f076c18",
+      "accent": "#4F947A",
+      "review": "Sintetizzatori luminosi e melodie minime disegnano un paesaggio immaginario.",
+      "curiosity": "Prodotto da Haruomi Hosono e pubblicato nel 1983 su Yen Records."
     }
   ]
 }

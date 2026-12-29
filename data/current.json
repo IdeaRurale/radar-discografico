@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:49:46.480Z",
+  "updated_at": "2026-12-29T08:00:45.682Z",
   "album_of_the_day": {
-    "id": "bark-psychosis-hex-1994",
-    "date": "2026-12-27",
-    "artist": "Bark Psychosis",
-    "title": "Hex",
-    "year": 1994,
-    "genre": "Post-rock, ambient, rock sperimentale",
-    "spotify_url": "https://open.spotify.com/album/7j98uMKCZuBQU1SPcrQAxP",
-    "cover_url": "https://i.scdn.co/image/ab67616d0000b27388d4aa0e201581ddc86fdeec",
-    "accent": "#65747C",
-    "review": "Chitarre sospese, pianoforte e silenzi: un viaggio notturno e ipnotico.",
-    "curiosity": "Simon Reynolds usò il termine post-rock recensendo questo disco."
+    "id": "inoyamaland-danzindan-pojidon-1983",
+    "date": "2026-12-29",
+    "artist": "Inoyamaland",
+    "title": "Danzindan-Pojidon",
+    "year": 1983,
+    "genre": "Ambient giapponese, elettronica",
+    "spotify_url": "https://open.spotify.com/album/5pOZiyJq4YQcTLkV3TyFjX",
+    "cover_url": "https://i.scdn.co/image/ab67616d0000b273d8b809f5ff0627337f076c18",
+    "accent": "#4F947A",
+    "review": "Sintetizzatori luminosi e melodie minime disegnano un paesaggio immaginario.",
+    "curiosity": "Prodotto da Haruomi Hosono e pubblicato nel 1983 su Yen Records."
   },
   "friday_releases": {
     "week_of": "2026-12-18",
@@ -56,25 +56,25 @@
   },
   "recent": [
     {
+      "id": "talk-talk-laughing-stock-1991",
+      "date": "2026-12-28",
+      "artist": "Talk Talk",
+      "title": "Laughing Stock",
+      "spotify_url": "https://open.spotify.com/album/7vqMpYHIqqWQQc0IVR03ue"
+    },
+    {
+      "id": "bark-psychosis-hex-1994",
+      "date": "2026-12-27",
+      "artist": "Bark Psychosis",
+      "title": "Hex",
+      "spotify_url": "https://open.spotify.com/album/7j98uMKCZuBQU1SPcrQAxP"
+    },
+    {
       "id": "boards-of-canada-music-has-the-right-to-children-1998",
       "date": "2026-12-20",
       "artist": "Boards of Canada",
       "title": "Music Has the Right to Children",
       "spotify_url": "https://open.spotify.com/album/1vWnB0hYmluskQuzxwo25a"
-    },
-    {
-      "id": "charles-mingus-the-black-saint-and-the-sinner-lady-1963",
-      "date": "2026-12-19",
-      "artist": "Charles Mingus",
-      "title": "The Black Saint and the Sinner Lady",
-      "spotify_url": "https://open.spotify.com/album/5K3hgJYRyL5H40e9a1940R"
-    },
-    {
-      "id": "ryuichi-sakamoto-async-2017",
-      "date": "2026-12-18",
-      "artist": "Ryuichi Sakamoto",
-      "title": "async",
-      "spotify_url": "https://open.spotify.com/album/3Kd4OGkyOjvB4P1j8bVJ2A"
     }
   ]
 }

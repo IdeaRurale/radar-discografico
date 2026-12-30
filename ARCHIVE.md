@@ -5,6 +5,7 @@ questa pagina è una vista leggibile che viene aggiornata insieme ad esso.
 
 | Data | Artista | Titolo | Anno | Genere |
 |---|---|---|---|---|
+| 2026-12-30 | The Modern Lovers | The Modern Lovers | 1976 | Proto-punk, garage rock |
 | 2026-12-29 | Inoyamaland | Danzindan-Pojidon | 1983 | Ambient giapponese, elettronica |
 | 2026-12-28 | Talk Talk | Laughing Stock | 1991 | Art rock, post-rock, jazz sperimentale |
 | 2026-12-27 | Bark Psychosis | Hex | 1994 | Post-rock, ambient, rock sperimentale |

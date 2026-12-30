@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:00:45.682Z",
+  "updated_at": "2026-12-30T08:09:45.818Z",
   "album_of_the_day": {
-    "id": "inoyamaland-danzindan-pojidon-1983",
-    "date": "2026-12-29",
-    "artist": "Inoyamaland",
-    "title": "Danzindan-Pojidon",
-    "year": 1983,
-    "genre": "Ambient giapponese, elettronica",
-    "spotify_url": "https://open.spotify.com/album/5pOZiyJq4YQcTLkV3TyFjX",
-    "cover_url": "https://i.scdn.co/image/ab67616d0000b273d8b809f5ff0627337f076c18",
-    "accent": "#4F947A",
-    "review": "Sintetizzatori luminosi e melodie minime disegnano un paesaggio immaginario.",
-    "curiosity": "Prodotto da Haruomi Hosono e pubblicato nel 1983 su Yen Records."
+    "id": "the-modern-lovers-the-modern-lovers-1976",
+    "date": "2026-12-30",
+    "artist": "The Modern Lovers",
+    "title": "The Modern Lovers",
+    "year": 1976,
+    "genre": "Proto-punk, garage rock",
+    "spotify_url": "https://open.spotify.com/album/7ro1W6lc4tuTaRyA8rnVm1",
+    "cover_url": "https://i.scdn.co/image/ab67616d0000b273b44ebe6e50148bca8bce584d",
+    "accent": "#4685AD",
+    "review": "Chitarre essenziali, organi ipnotici e ironia: il punk prima del punk.",
+    "curiosity": "John Cale produsse sei brani dell'album originale."
   },
   "friday_releases": {
     "week_of": "2026-12-18",
@@ -56,6 +56,13 @@
   },
   "recent": [
     {
+      "id": "inoyamaland-danzindan-pojidon-1983",
+      "date": "2026-12-29",
+      "artist": "Inoyamaland",
+      "title": "Danzindan-Pojidon",
+      "spotify_url": "https://open.spotify.com/album/5pOZiyJq4YQcTLkV3TyFjX"
+    },
+    {
       "id": "talk-talk-laughing-stock-1991",
       "date": "2026-12-28",
       "artist": "Talk Talk",
@@ -68,13 +75,6 @@
       "artist": "Bark Psychosis",
       "title": "Hex",
       "spotify_url": "https://open.spotify.com/album/7j98uMKCZuBQU1SPcrQAxP"
-    },
-    {
-      "id": "boards-of-canada-music-has-the-right-to-children-1998",
-      "date": "2026-12-20",
-      "artist": "Boards of Canada",
-      "title": "Music Has the Right to Children",
-      "spotify_url": "https://open.spotify.com/album/1vWnB0hYmluskQuzxwo25a"
     }
   ]
 }

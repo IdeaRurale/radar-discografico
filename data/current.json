@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T08:09:45.818Z",
+  "updated_at": "2026-12-31T07:53:22.499Z",
   "album_of_the_day": {
-    "id": "the-modern-lovers-the-modern-lovers-1976",
-    "date": "2026-12-30",
-    "artist": "The Modern Lovers",
-    "title": "The Modern Lovers",
-    "year": 1976,
-    "genre": "Proto-punk, garage rock",
-    "spotify_url": "https://open.spotify.com/album/7ro1W6lc4tuTaRyA8rnVm1",
-    "cover_url": "https://i.scdn.co/image/ab67616d0000b273b44ebe6e50148bca8bce584d",
-    "accent": "#4685AD",
-    "review": "Chitarre essenziali, organi ipnotici e ironia: il punk prima del punk.",
-    "curiosity": "John Cale produsse sei brani dell'album originale."
+    "id": "alice-coltrane-journey-in-satchidananda-1971",
+    "date": "2026-12-31",
+    "artist": "Alice Coltrane",
+    "title": "Journey in Satchidananda",
+    "year": 1971,
+    "genre": "Spiritual jazz, modal jazz",
+    "spotify_url": "https://open.spotify.com/album/6zV55F6W8kh1qe8LHhqRbz",
+    "cover_url": null,
+    "accent": "#B54B30",
+    "review": "Arpa, bordoni e sax disegnano un jazz meditativo, intenso e luminoso.",
+    "curiosity": "Pharoah Sanders suona il sax soprano e le percussioni."
   },
   "friday_releases": {
     "week_of": "2026-12-18",
@@ -56,6 +56,13 @@
   },
   "recent": [
     {
+      "id": "the-modern-lovers-the-modern-lovers-1976",
+      "date": "2026-12-30",
+      "artist": "The Modern Lovers",
+      "title": "The Modern Lovers",
+      "spotify_url": "https://open.spotify.com/album/7ro1W6lc4tuTaRyA8rnVm1"
+    },
+    {
       "id": "inoyamaland-danzindan-pojidon-1983",
       "date": "2026-12-29",
       "artist": "Inoyamaland",
@@ -68,13 +75,6 @@
       "artist": "Talk Talk",
       "title": "Laughing Stock",
       "spotify_url": "https://open.spotify.com/album/7vqMpYHIqqWQQc0IVR03ue"
-    },
-    {
-      "id": "bark-psychosis-hex-1994",
-      "date": "2026-12-27",
-      "artist": "Bark Psychosis",
-      "title": "Hex",
-      "spotify_url": "https://open.spotify.com/album/7j98uMKCZuBQU1SPcrQAxP"
     }
   ]
 }

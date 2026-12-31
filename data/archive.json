@@ -117,6 +117,19 @@
       "accent": "#4685AD",
       "review": "Chitarre essenziali, organi ipnotici e ironia: il punk prima del punk.",
       "curiosity": "John Cale produsse sei brani dell'album originale."
+    },
+    {
+      "id": "alice-coltrane-journey-in-satchidananda-1971",
+      "date": "2026-12-31",
+      "artist": "Alice Coltrane",
+      "title": "Journey in Satchidananda",
+      "year": 1971,
+      "genre": "Spiritual jazz, modal jazz",
+      "spotify_url": "https://open.spotify.com/album/6zV55F6W8kh1qe8LHhqRbz",
+      "cover_url": null,
+      "accent": "#B54B30",
+      "review": "Arpa, bordoni e sax disegnano un jazz meditativo, intenso e luminoso.",
+      "curiosity": "Pharoah Sanders suona il sax soprano e le percussioni."
     }
   ]
 }

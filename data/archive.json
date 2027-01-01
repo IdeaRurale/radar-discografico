@@ -130,6 +130,19 @@
       "accent": "#B54B30",
       "review": "Arpa, bordoni e sax disegnano un jazz meditativo, intenso e luminoso.",
       "curiosity": "Pharoah Sanders suona il sax soprano e le percussioni."
+    },
+    {
+      "id": "stereolab-dots-and-loops-1997",
+      "date": "2027-01-01",
+      "artist": "Stereolab",
+      "title": "Dots and Loops",
+      "year": 1997,
+      "genre": "Art pop, indietronica, post-rock",
+      "spotify_url": "https://open.spotify.com/album/5YZmrMsFY6xdUBsS7DJxaz",
+      "cover_url": null,
+      "accent": "#779C54",
+      "review": "Bossa nova, jazz e sintetizzatori: un pop sofisticato e futurista.",
+      "curiosity": "Sette brani furono registrati a Chicago con John McEntire."
     }
   ]
 }

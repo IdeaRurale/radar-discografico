@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T08:31:11.294Z",
+  "updated_at": "2027-01-01T09:08:43.538Z",
   "album_of_the_day": {
-    "id": "alice-coltrane-journey-in-satchidananda-1971",
-    "date": "2026-12-31",
-    "artist": "Alice Coltrane",
-    "title": "Journey in Satchidananda",
-    "year": 1971,
-    "genre": "Spiritual jazz, modal jazz",
-    "spotify_url": "https://open.spotify.com/album/6zV55F6W8kh1qe8LHhqRbz",
-    "cover_url": "https://i.scdn.co/image/ab67616d00001e0255c9b757d8d511d196350bfa",
-    "accent": "#B54B30",
-    "review": "Arpa, bordoni e sax disegnano un jazz meditativo, intenso e luminoso.",
-    "curiosity": "Pharoah Sanders suona il sax soprano e le percussioni."
+    "id": "stereolab-dots-and-loops-1997",
+    "date": "2027-01-01",
+    "artist": "Stereolab",
+    "title": "Dots and Loops",
+    "year": 1997,
+    "genre": "Art pop, indietronica, post-rock",
+    "spotify_url": "https://open.spotify.com/album/5YZmrMsFY6xdUBsS7DJxaz",
+    "cover_url": null,
+    "accent": "#779C54",
+    "review": "Bossa nova, jazz e sintetizzatori: un pop sofisticato e futurista.",
+    "curiosity": "Sette brani furono registrati a Chicago con John McEntire."
   },
   "friday_releases": {
     "week_of": "2026-12-18",
@@ -56,6 +56,13 @@
   },
   "recent": [
     {
+      "id": "alice-coltrane-journey-in-satchidananda-1971",
+      "date": "2026-12-31",
+      "artist": "Alice Coltrane",
+      "title": "Journey in Satchidananda",
+      "spotify_url": "https://open.spotify.com/album/6zV55F6W8kh1qe8LHhqRbz"
+    },
+    {
       "id": "the-modern-lovers-the-modern-lovers-1976",
       "date": "2026-12-30",
       "artist": "The Modern Lovers",
@@ -68,13 +75,6 @@
       "artist": "Inoyamaland",
       "title": "Danzindan-Pojidon",
       "spotify_url": "https://open.spotify.com/album/5pOZiyJq4YQcTLkV3TyFjX"
-    },
-    {
-      "id": "talk-talk-laughing-stock-1991",
-      "date": "2026-12-28",
-      "artist": "Talk Talk",
-      "title": "Laughing Stock",
-      "spotify_url": "https://open.spotify.com/album/7vqMpYHIqqWQQc0IVR03ue"
     }
   ]
 }

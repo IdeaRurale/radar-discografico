@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T09:13:36.270Z",
+  "updated_at": "2027-01-01T09:14:34.592Z",
   "album_of_the_day": {
     "id": "stereolab-dots-and-loops-1997",
     "date": "2027-01-01",
@@ -15,42 +15,49 @@
     "curiosity": "Sette brani furono registrati a Chicago con John McEntire."
   },
   "friday_releases": {
-    "week_of": "2026-12-18",
+    "week_of": "2027-01-01",
     "items": [
       {
-        "id": "pharakami-sanders-wave-of-kool-air-2026",
-        "artist": "Pharakami Sanders",
-        "title": "Wave Of Kool Air",
-        "genre": "Footwork, jazz elettronico",
-        "spotify_url": "https://open.spotify.com/search/Pharakami%20Sanders%20Wave%20Of%20Kool%20Air"
+        "id": "ulver-neverland-ii-2026",
+        "artist": "Ulver",
+        "title": "Neverland II",
+        "genre": "Elettronica, ambient",
+        "spotify_url": "https://open.spotify.com/album/3tKj4M4dFLQed7PaBMnwSY"
       },
       {
-        "id": "mare-immobile-pallette-if-i-fade-let-it-be-quiet-2026",
-        "artist": "mare immobile + Pallette",
-        "title": "If I Fade, Let It Be Quiet",
+        "id": "rosales-meeting-places-2027",
+        "artist": "Rosales",
+        "title": "Meeting Places",
         "genre": "Ambient, drone",
-        "spotify_url": "https://open.spotify.com/search/mare%20immobile%20%2B%20Pallette%20If%20I%20Fade%2C%20Let%20It%20Be%20Quiet"
+        "spotify_url": "https://open.spotify.com/search/Rosales%20Meeting%20Places"
       },
       {
-        "id": "knife-into-your-nightmare-2026",
-        "artist": "Knife",
-        "title": "Into Your Nightmare",
-        "genre": "Speed metal, black metal",
-        "spotify_url": "https://open.spotify.com/search/Knife%20Into%20Your%20Nightmare"
+        "id": "we-deserve-this-layers-2027",
+        "artist": "We Deserve This",
+        "title": "Layers",
+        "genre": "Pianoforte, modern classical",
+        "spotify_url": "https://open.spotify.com/album/0lcJSPAdkZB0UxcuEgKCIy"
       },
       {
-        "id": "sebby-kowal-spacious-2026",
-        "artist": "Sebby Kowal",
-        "title": "Spacious",
-        "genre": "Ambient, dub",
-        "spotify_url": "https://open.spotify.com/search/Sebby%20Kowal%20Spacious"
+        "id": "six-dead-bulgarians-the-qualia-paradox-2027",
+        "artist": "Six Dead Bulgarians",
+        "title": "The Qualia Paradox",
+        "genre": "Ambient, post-industrial",
+        "spotify_url": "https://open.spotify.com/album/2uc8H7BG7OCoL5QgjXzPx3"
       },
       {
-        "id": "anne-tapt-a-gentle-glow-2026",
-        "artist": "Anne Tapt",
-        "title": "A Gentle Glow",
-        "genre": "Black metal atmosferico",
-        "spotify_url": "https://open.spotify.com/search/Anne%20Tapt%20A%20Gentle%20Glow"
+        "id": "giuseppe-antonuccio-qua-nessuno-e-straniero-2026",
+        "artist": "Giuseppe Antonuccio",
+        "title": "Qua nessuno è straniero",
+        "genre": "Improvvisazione, musica concreta",
+        "spotify_url": "https://open.spotify.com/search/Giuseppe%20Antonuccio%20Qua%20nessuno%20%C3%A8%20straniero"
+      },
+      {
+        "id": "god-is-an-astronaut-epitaph-2027-definitive-edition-2027",
+        "artist": "God Is An Astronaut",
+        "title": "Epitaph (2027 Definitive Edition)",
+        "genre": "Post-rock, riedizione",
+        "spotify_url": "https://open.spotify.com/album/3AkG9P37YAyCanpBFJQ0oU"
       }
     ]
   },

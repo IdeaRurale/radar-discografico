@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T09:14:34.592Z",
+  "updated_at": "2027-01-02T10:00:48.484Z",
   "album_of_the_day": {
-    "id": "stereolab-dots-and-loops-1997",
-    "date": "2027-01-01",
-    "artist": "Stereolab",
-    "title": "Dots and Loops",
-    "year": 1997,
-    "genre": "Art pop, indietronica, post-rock",
-    "spotify_url": "https://open.spotify.com/album/4TQhvd3hojFZAIZCRULdhn",
-    "cover_url": "https://i.scdn.co/image/ab67616d00001e02397a2d2b64bca87572a8f876",
-    "accent": "#779C54",
-    "review": "Bossa nova, jazz e sintetizzatori: un pop sofisticato e futurista.",
-    "curiosity": "Sette brani furono registrati a Chicago con John McEntire."
+    "id": "aphex-twin-selected-ambient-works-85-92-1992",
+    "date": "2027-01-02",
+    "artist": "Aphex Twin",
+    "title": "Selected Ambient Works 85-92",
+    "year": 1992,
+    "genre": "Ambient techno, IDM",
+    "spotify_url": "https://open.spotify.com/album/7aNclGRxTysfh6z0d8671k",
+    "cover_url": "https://i.scdn.co/image/ab67616d00001e0238906032688bb13b135ce19a",
+    "accent": "#979797",
+    "review": "Ritmi ipnotici e sintetizzatori sognanti: una pietra miliare dell’elettronica.",
+    "curiosity": "Uscì nel 1992 per Apollo, sottoetichetta di R&S Records."
   },
   "friday_releases": {
     "week_of": "2027-01-01",
@@ -63,6 +63,13 @@
   },
   "recent": [
     {
+      "id": "stereolab-dots-and-loops-1997",
+      "date": "2027-01-01",
+      "artist": "Stereolab",
+      "title": "Dots and Loops",
+      "spotify_url": "https://open.spotify.com/album/4TQhvd3hojFZAIZCRULdhn"
+    },
+    {
       "id": "alice-coltrane-journey-in-satchidananda-1971",
       "date": "2026-12-31",
       "artist": "Alice Coltrane",
@@ -75,13 +82,6 @@
       "artist": "The Modern Lovers",
       "title": "The Modern Lovers",
       "spotify_url": "https://open.spotify.com/album/7ro1W6lc4tuTaRyA8rnVm1"
-    },
-    {
-      "id": "inoyamaland-danzindan-pojidon-1983",
-      "date": "2026-12-29",
-      "artist": "Inoyamaland",
-      "title": "Danzindan-Pojidon",
-      "spotify_url": "https://open.spotify.com/album/5pOZiyJq4YQcTLkV3TyFjX"
     }
   ]
 }

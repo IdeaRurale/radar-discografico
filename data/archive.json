@@ -143,6 +143,19 @@
       "accent": "#779C54",
       "review": "Bossa nova, jazz e sintetizzatori: un pop sofisticato e futurista.",
       "curiosity": "Sette brani furono registrati a Chicago con John McEntire."
+    },
+    {
+      "id": "aphex-twin-selected-ambient-works-85-92-1992",
+      "date": "2027-01-02",
+      "artist": "Aphex Twin",
+      "title": "Selected Ambient Works 85-92",
+      "year": 1992,
+      "genre": "Ambient techno, IDM",
+      "spotify_url": "https://open.spotify.com/album/7aNclGRxTysfh6z0d8671k",
+      "cover_url": "https://i.scdn.co/image/ab67616d00001e0238906032688bb13b135ce19a",
+      "accent": "#979797",
+      "review": "Ritmi ipnotici e sintetizzatori sognanti: una pietra miliare dell’elettronica.",
+      "curiosity": "Uscì nel 1992 per Apollo, sottoetichetta di R&S Records."
     }
   ]
 }

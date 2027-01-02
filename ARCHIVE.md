@@ -5,6 +5,7 @@ questa pagina è una vista leggibile che viene aggiornata insieme ad esso.
 
 | Data | Artista | Titolo | Anno | Genere |
 |---|---|---|---|---|
+| 2027-01-02 | Aphex Twin | Selected Ambient Works 85-92 | 1992 | Ambient techno, IDM |
 | 2027-01-01 | Stereolab | Dots and Loops | 1997 | Art pop, indietronica, post-rock |
 | 2026-12-31 | Alice Coltrane | Journey in Satchidananda | 1971 | Spiritual jazz, modal jazz |
 | 2026-12-30 | The Modern Lovers | The Modern Lovers | 1976 | Proto-punk, garage rock |

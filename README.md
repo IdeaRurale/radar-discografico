@@ -1,10 +1,9 @@
 # Radar discografico
 
-Archivio dati di un widget iPhone per la scoperta musicale. ChatGPT cura album del giorno e uscite del venerdì
-e li scrive qui; il widget (creato nell'app Claude) legge `data/current.json` e funziona senza che il Mac o il PC siano accesi.
+Archivio dati di un widget iPhone per la scoperta musicale. ChatGPT cura la selezione musicale e rifornisce una riserva di album verificati. GitHub Actions pubblica un album al giorno; il widget (creato nell'app Claude) continua a leggere `data/current.json` senza che il Mac o il PC siano accesi. Le uscite del venerdì restano editoriali.
 
 ```
-ChatGPT (automazioni) ──commit──▶ GitHub (questo repo, pubblico) ──https──▶ widget iPhone
+ChatGPT ──curatela──▶ data/reserve.json ──GitHub Actions──▶ data/current.json ──https──▶ widget iPhone
                                    data/current.json  ← letto dal widget
                                    data/archive.json  ← archivio senza duplicati
                                    ARCHIVE.md         ← vista leggibile (link "Archivio")
@@ -22,11 +21,16 @@ ChatGPT (automazioni) ──commit──▶ GitHub (questo repo, pubblico) ─�
 ## Contenuto
 
 - `data/current.json` — dati correnti. Schema: `schema/radar.schema.json`.
+- `data/reserve.json` — riserva di schede verificate, senza date; il pubblicatore salta quelle già utilizzate.
+- `scripts/publish-daily.mjs` — pubblicatore deterministico, senza API AI e senza token esterni.
+- `.github/workflows/publish-daily.yml` — pubblicazione alle 07:15, 07:45 e 10:15 Europe/Rome; seconda e terza esecuzione non riscrivono un giorno già allineato.
 - `data/archive.json` — tutti gli album del giorno. Vincoli: id, data e coppia artista+titolo unici.
 - `ARCHIVE.md` — tabella leggibile.
 - `tests/` — validatore senza dipendenze (`node tests/validate.mjs`) e test (`node --test tests/validate.test.mjs`).
 - `.github/workflows/validate.yml` — esegue i test a ogni commit.
 - `docs/INSTALL.md`, `docs/CHATGPT.md` — installazione e istruzioni per ChatGPT.
+
+Le schede nuove vengono validate prima del commit. La riserva è mantenuta da ChatGPT; il consumo e la sincronizzazione sono descritti in [docs/RESERVE.md](docs/RESERVE.md). Il widget e lo schema corrente non cambiano.
 
 ## Schema in breve
 

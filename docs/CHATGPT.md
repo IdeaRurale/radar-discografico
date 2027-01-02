@@ -1,6 +1,6 @@
 # Istruzioni per ChatGPT
 
-Il widget legge solo `data/current.json`. ChatGPT lo aggiorna (insieme a `data/archive.json` e `ARCHIVE.md`) con il connettore GitHub.
+Il widget legge solo `data/current.json`. Il pubblicatore GitHub Actions lo aggiorna quotidianamente insieme a `data/archive.json` e `ARCHIVE.md`, usando schede verificate in `data/reserve.json`. ChatGPT cura la riserva, sincronizza la pagina e pubblica le uscite del venerdì. Vedi [RESERVE.md](RESERVE.md).
 Prima di tutto verifica che il connettore possa **scrivere** (creare commit) sul repository: in alcuni piani il connettore GitHub di ChatGPT è di sola lettura.
 Se non può scrivere, vedi "Piano B" in fondo.
 
@@ -15,7 +15,7 @@ Il widget iPhone legge il repository GitHub PUBBLICO <proprietario>/radar-discog
 Aggiornalo solo con il connettore GitHub, con commit diretti su main. Non scrivere mai credenziali,
 dati personali, email o numeri di telefono nei file. Non toccare file diversi da quelli elencati.
 
-File che puoi modificare: data/current.json, data/archive.json, ARCHIVE.md.
+File che puoi modificare: data/current.json, data/archive.json, ARCHIVE.md solo per il recupero giornaliero; data/reserve.json solo per il rifornimento della riserva. Per le uscite del venerdì modifica esclusivamente data/current.json.
 Lo schema è in schema/radar.schema.json: rispettalo alla lettera, comprese le lunghezze massime:
 review 84 caratteri, curiosity 72, artist 60, title 80, genre 40; nelle uscite del venerdì artist 40 e title 50.
 
@@ -33,25 +33,13 @@ Regole sui dati veri:
 
 ## 2. Automazione "Album del giorno" (ogni mattina alle 08:00)
 
-```
-Esegui l'aggiornamento giornaliero di Radar discografico.
-1. Leggi data/archive.json dal repository e annota tutti gli album già proposti.
-2. Scegli l'album del giorno: non presente in archivio, in linea con la rivista Rumore, alternando i generi
-   nel corso della settimana (jazz, ambient giapponese, rock alternativo, elettronica, sperimentale).
-3. Verifica con una ricerca che artista, titolo, anno e URL Spotify dell'album siano corretti.
-4. Costruisci l'oggetto album secondo schema/radar.schema.json con date = data di oggi (YYYY-MM-DD, fuso Europe/Rome).
-5. In data/archive.json aggiungi l'album in fondo a "albums" (non modificare le voci esistenti).
-6. In data/current.json imposta:
-   - updated_at = ora attuale in formato ISO 8601 UTC;
-   - album_of_the_day = lo stesso identico oggetto aggiunto in archivio;
-   - recent = gli ultimi 3 album dell'archivio prima di oggi, dal più recente, con soli i campi
-     id, date, artist, title, spotify_url;
-   - friday_releases = lascialo invariato.
-7. In ARCHIVE.md aggiungi in cima alla tabella la riga: | data | artista | titolo | anno | genere |
-8. Esegui UN solo commit su main con messaggio "Album del giorno AAAA-MM-GG" che comprenda i tre file.
-9. Rileggi data/current.json dal repository e controlla che sia JSON valido; in caso di errore correggi e rifai il commit.
-Rispondi con una riga: artista - titolo (anno) e l'esito del commit.
-```
+GitHub Actions è il pubblicatore principale: sceglie la prima scheda di riserva non presente nell'archivio o nelle uscite del venerdì, assegna la data locale di Roma, valida, pubblica con un commit atomico e verifica. ChatGPT alle 08:00 legge il risultato reale, non sceglie un secondo disco.
+
+1. Leggi main, `data/current.json`, `data/archive.json`, `data/reserve.json` e la pagina Radar.
+2. Se il disco di oggi è già pubblicato e i dati sono coerenti, usa quello; non riscrivere GitHub.
+3. Se manca, esegui le regole del pubblicatore `scripts/publish-daily.mjs` con i dati appena letti e la stessa prima scheda di riserva. Verifica e pubblica solo i tre file del giornaliero con un commit atomico, usando expected_sha e senza force. Rileggi main. Non scegliere un altro album in parallelo.
+4. Sincronizza le schede mancanti dalla riserva nella pagina Radar, senza doppioni, con la motivazione e la fonte della voce. Invia il consiglio e l'esito.
+5. Il rifornimento della riserva è separato e documentato in [RESERVE.md](RESERVE.md). Non cancellare le voci consumate: l'archivio le esclude automaticamente. Le uscite del venerdì non devono includere titoli già in riserva.
 
 ## 3. Automazione "Nuove uscite" (ogni venerdì mattina)
 
@@ -72,7 +60,7 @@ Rispondi con l'elenco delle uscite e l'esito del commit.
 
 ## 4. Se il commit fallisce
 
-La GitHub Action "Valida i dati" segna il commit in rosso se il JSON non rispetta lo schema o contiene duplicati.
+Il pubblicatore valida prima di scrivere e controlla main dopo il push; ha tre finestre giornaliere di recupero. La GitHub Action "Valida i dati" segna il commit in rosso se il JSON non rispetta lo schema o contiene duplicati.
 Il widget continua a mostrare l'ultimo dato valido che ha già scaricato, ma legge `main`: correggi il file il prima possibile
 (chiedi a ChatGPT di leggere l'errore dalla scheda Actions e di rifare il commit).
 

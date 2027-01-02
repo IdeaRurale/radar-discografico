@@ -1,0 +1,90 @@
+name: Pubblica album del giorno
+
+on:
+  schedule:
+    - cron: '15 7 * * *'
+      timezone: Europe/Rome
+    - cron: '45 7 * * *'
+      timezone: Europe/Rome
+    - cron: '15 10 * * *'
+      timezone: Europe/Rome
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Simulazione senza scrittura
+        type: boolean
+        default: true
+  push:
+    paths:
+      - '.github/workflows/publish-daily.yml'
+      - 'scripts/publish-daily.mjs'
+      - 'tests/publish-daily.test.mjs'
+      - 'data/reserve.json'
+
+concurrency:
+  group: radar-publish-daily
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test tests/*.test.mjs
+      - run: node tests/validate.mjs
+      - run: node scripts/publish-daily.mjs --dry-run
+
+  publish:
+    needs: test
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pubblica e verifica su main (senza force push)
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            node --test tests/*.test.mjs
+            node scripts/publish-daily.mjs --publish
+            node tests/validate.mjs
+            node scripts/publish-daily.mjs --verify
+            if git diff --quiet -- data/current.json data/archive.json ARCHIVE.md; then
+              echo 'Album già pubblicato e verificato.'
+              exit 0
+            fi
+            git add -- data/current.json data/archive.json ARCHIVE.md
+            day=$(node -p "require('./data/current.json').album_of_the_day.date")
+            git commit -m "Album del giorno $day"
+            commit=$(git rev-parse HEAD)
+            if git push origin HEAD:main; then
+              git fetch origin main
+              git merge-base --is-ancestor "$commit" origin/main
+              git reset --hard origin/main
+              node tests/validate.mjs
+              node scripts/publish-daily.mjs --verify
+              exit 0
+            fi
+            echo "Conflitto o errore push; rilettura main, tentativo $attempt"
+            sleep 10
+          done
+          echo 'Pubblicazione non riuscita dopo tre tentativi' >&2
+          exit 1

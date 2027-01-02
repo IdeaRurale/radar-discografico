@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "album": {
+        "id": "can-tago-mago-1971",
+        "artist": "Can",
+        "title": "Tago Mago",
+        "year": 1971,
+        "genre": "Krautrock, rock sperimentale",
+        "spotify_url": "https://open.spotify.com/album/5iWtrhvwOCWnHN14rqub04",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e024c8df6e776670be529fef096",
+        "accent": "#C7A05E",
+        "review": "Groove ipnotici, improvvisazione e montaggi radicali: rock in forma libera.",
+        "curiosity": "Fu il primo album in studio dei Can con Damo Suzuki."
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Tago_Mago",
+      "motivation": "Un punto di partenza per il krautrock e la musica ritmica sperimentale."
+    },
+    {
+      "album": {
+        "id": "pharoah-sanders-karma-1969",
+        "artist": "Pharoah Sanders",
+        "title": "Karma",
+        "year": 1969,
+        "genre": "Spiritual jazz, free jazz",
+        "spotify_url": "https://open.spotify.com/album/04sSPjO9MQFQ6fG4lpBI3G",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0249f8ab3adcdfd7d6acaa2e3a",
+        "accent": "#C59A58",
+        "review": "Sax, percussioni e voci costruiscono una lunga meditazione collettiva.",
+        "curiosity": "The Creator Has a Master Plan occupa gran parte del disco."
+      },
+      "source_url": "https://music.apple.com/us/album/karma/1443785100",
+      "motivation": "Per esplorare il jazz spirituale e le sue tensioni fra melodia e improvvisazione."
+    },
+    {
+      "album": {
+        "id": "hiroshi-yoshimura-music-for-nine-post-cards-1982",
+        "artist": "Hiroshi Yoshimura",
+        "title": "Music for Nine Post Cards",
+        "year": 1982,
+        "genre": "Ambient giapponese, kankyō ongaku",
+        "spotify_url": "https://open.spotify.com/album/0rsMWl21hQOGOwBr6yMtrA",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0262162001daa3e45ab2fd47be",
+        "accent": "#8CAD9B",
+        "review": "Tastiere leggere e pause misurate trasformano l’ambiente in musica.",
+        "curiosity": "Fu concepito anche per gli spazi del museo Hara di Tokyo."
+      },
+      "source_url": "https://pitchfork.com/reviews/albums/hiroshi-yoshimura-music-for-nine-postcards/",
+      "motivation": "Per un ascolto distensivo e per capire la musica ambientale giapponese."
+    },
+    {
+      "album": {
+        "id": "cocteau-twins-heaven-or-las-vegas-1990",
+        "artist": "Cocteau Twins",
+        "title": "Heaven or Las Vegas",
+        "year": 1990,
+        "genre": "Dream pop, ethereal wave",
+        "spotify_url": "https://open.spotify.com/album/5lEphbceIgaK1XxWeSrC9E",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02fe6211303e796f3d5b7a0e02",
+        "accent": "#B75D78",
+        "review": "Chitarre scintillanti e voce fluttuante: una forma luminosa di dream pop.",
+        "curiosity": "Fu l’ultimo album dei Cocteau Twins per la 4AD."
+      },
+      "source_url": "https://cocteautwins.com/press-and-news/2020/09/17/30-years-in-heaven-or-las-vegas/",
+      "motivation": "Per scoprire una delle radici melodiche dello shoegaze."
+    },
+    {
+      "album": {
+        "id": "nujabes-modal-soul-2005",
+        "artist": "Nujabes",
+        "title": "Modal Soul",
+        "year": 2005,
+        "genre": "Jazz rap, hip hop",
+        "spotify_url": "https://open.spotify.com/album/0SzXUuxvnWLZo7JZGEONxI",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0228e6909795cc2c798fc9e1da",
+        "accent": "#A87457",
+        "review": "Campioni jazz e beat morbidi si intrecciano in un hip hop contemplativo.",
+        "curiosity": "Il brano Luv (sic.) pt3 vede la partecipazione di Shing02."
+      },
+      "source_url": "https://www.youtube.com/watch?v=dcYJg5gGHC0",
+      "motivation": "Un ponte giapponese fra il jazz e la cultura hip hop indipendente."
+    },
+    {
+      "album": {
+        "id": "miles-davis-in-a-silent-way-1969",
+        "artist": "Miles Davis",
+        "title": "In a Silent Way",
+        "year": 1969,
+        "genre": "Jazz fusion, jazz elettrico",
+        "spotify_url": "https://open.spotify.com/album/0Hs3BomCdwIWRhgT57x22T",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02b49905712678a33f50da4f1b",
+        "accent": "#8EAA88",
+        "review": "Tastiere elettriche e tromba rarefatta sospendono il tempo del jazz.",
+        "curiosity": "L’LP originale è diviso in due composizioni, una per lato."
+      },
+      "source_url": "https://milesdavis.com/albums/in-a-silent-way/",
+      "motivation": "Per seguire il passaggio dal jazz modale alla ricerca elettrica."
+    },
+    {
+      "album": {
+        "id": "my-bloody-valentine-loveless-1991",
+        "artist": "My Bloody Valentine",
+        "title": "Loveless",
+        "year": 1991,
+        "genre": "Shoegaze, noise pop",
+        "spotify_url": "https://open.spotify.com/album/3USQKOw0se5pBNEndu82Rb",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02c3e9c9fed4906712461a35ac",
+        "accent": "#CB607F",
+        "review": "Distorsioni avvolgenti e melodie fragili convivono in una nebbia sonora.",
+        "curiosity": "Il disco uscì nel 1991 per Creation Records."
+      },
+      "source_url": "https://creation-records.com/2016/11/03/my-bloody-valentines-loveless-turns-25/",
+      "motivation": "Un classico per comprendere il suono dello shoegaze."
+    },
+    {
+      "album": {
+        "id": "yasuaki-shimizu-kakashi-1982",
+        "artist": "Yasuaki Shimizu",
+        "title": "Kakashi",
+        "year": 1982,
+        "genre": "Elettronica giapponese, ambient dub",
+        "spotify_url": "https://open.spotify.com/album/7LfndVfgDfB9e7BwHPDuOT",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02c8c654ccb46451379b0cbaef",
+        "accent": "#C48D55",
+        "review": "Sax, dub e ritmi obliqui attraversano il confine fra jazz ed elettronica.",
+        "curiosity": "Shimizu fu anche il leader del gruppo giapponese Mariah."
+      },
+      "source_url": "https://paltoflats.com/release/yasuaki-shimizu-kakashi/",
+      "motivation": "Per approfondire l’ambient giapponese oltre le forme più minimaliste."
+    },
+    {
+      "album": {
+        "id": "nala-sinephro-space-1-8-2021",
+        "artist": "Nala Sinephro",
+        "title": "Space 1.8",
+        "year": 2021,
+        "genre": "Ambient jazz, jazz sperimentale",
+        "spotify_url": "https://open.spotify.com/album/51HFfu3GhuXa4VUnlpJJy8",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0299e60c06162fd5cb1ff6d0b8",
+        "accent": "#B2A091",
+        "review": "Arpa, synth modulari e fiati disegnano un jazz rarefatto e luminoso.",
+        "curiosity": "Il disco comprende otto brani chiamati Space 1 fino a Space 8."
+      },
+      "source_url": "https://pitchfork.com/reviews/albums/nala-sinephro-space-18/",
+      "motivation": "Per scoprire il dialogo contemporaneo fra jazz e ambient."
+    },
+    {
+      "album": {
+        "id": "suicide-suicide-1977",
+        "artist": "Suicide",
+        "title": "Suicide",
+        "year": 1977,
+        "genre": "Synth punk, elettronica sperimentale",
+        "spotify_url": "https://open.spotify.com/album/46kw5FsFdJhNRL8wfHM9Bp",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e029707d3e2f2406aab2282cf9e",
+        "accent": "#B74B50",
+        "review": "Drum machine e voce inquieta reinventano il punk senza chitarre.",
+        "curiosity": "L’esordio del duo fu pubblicato da Red Star Records."
+      },
+      "source_url": "https://www.sentireascoltare.com/album/suicide-suicide-1977/",
+      "motivation": "Per le radici dell’elettronica alternativa e del post-punk."
+    },
+    {
+      "album": {
+        "id": "fennesz-endless-summer-2001",
+        "artist": "Fennesz",
+        "title": "Endless Summer",
+        "year": 2001,
+        "genre": "Glitch, ambient elettronico",
+        "spotify_url": "https://open.spotify.com/album/3Ombmwfn0Wi3twVHD0VyxS",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0250bb20bb2b20606ed918d652",
+        "accent": "#C89B62",
+        "review": "Chitarre digitalmente scomposte lasciano emergere melodie luminose.",
+        "curiosity": "L’album uscì nel giugno 2001 per Mego."
+      },
+      "source_url": "https://fennesz.com/discography/endless-summer",
+      "motivation": "Per sentire come l’elettronica digitale possa diventare emotiva."
+    },
+    {
+      "album": {
+        "id": "john-coltrane-a-love-supreme-1965",
+        "artist": "John Coltrane",
+        "title": "A Love Supreme",
+        "year": 1965,
+        "genre": "Jazz modale, spiritual jazz",
+        "spotify_url": "https://open.spotify.com/album/7Eoz7hJvaX1eFkbpQxC5PA",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02ea42191f549dce4d9c8ecd1a",
+        "accent": "#7894A9",
+        "review": "Il quartetto costruisce una suite intensa, spirituale e ritmicamente viva.",
+        "curiosity": "Fu registrato il 9 dicembre 1964 negli studi Van Gelder."
+      },
+      "source_url": "https://www.allmusic.com/album/mw0000187827",
+      "motivation": "Una tappa essenziale per chi ama Coltrane e il jazz spirituale."
+    },
+    {
+      "album": {
+        "id": "fishmans-long-season-1996",
+        "artist": "Fishmans",
+        "title": "Long Season",
+        "year": 1996,
+        "genre": "Dream pop, dub, psichedelia",
+        "spotify_url": "https://open.spotify.com/album/4EX1fAypgQC9wDjGI5QzbZ",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02f9f1de08fccfce6067fbd225",
+        "accent": "#A8946D",
+        "review": "Una suite di pop sospeso si dilata tra dub, pianoforte e psichedelia.",
+        "curiosity": "L’album è un’unica composizione di circa 35 minuti."
+      },
+      "source_url": "https://pitchfork.com/reviews/albums/fishmans-long-season/",
+      "motivation": "Per esplorare il rock giapponese più contemplativo."
+    },
+    {
+      "album": {
+        "id": "sonic-youth-daydream-nation-1988",
+        "artist": "Sonic Youth",
+        "title": "Daydream Nation",
+        "year": 1988,
+        "genre": "Noise rock, alternative rock",
+        "spotify_url": "https://open.spotify.com/album/3BYlBcND6PeKoW6ZODjZO3",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02dae82a57e7385bc847f9f495",
+        "accent": "#CCA46F",
+        "review": "Chitarre dissonanti e strutture aperte convivono con melodie memorabili.",
+        "curiosity": "Fu il primo doppio LP dei Sonic Youth."
+      },
+      "source_url": "https://sonicyouth.bandcamp.com/album/daydream-nation",
+      "motivation": "Per capire come il noise sia entrato nel rock indipendente."
+    },
+    {
+      "album": {
+        "id": "laraaji-ambient-3-day-of-radiance-1980",
+        "artist": "Laraaji",
+        "title": "Ambient 3: Day of Radiance",
+        "year": 1980,
+        "genre": "Ambient, minimalismo, new age",
+        "spotify_url": "https://open.spotify.com/album/42Lahj8mKJKxPgncRXPuPw",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02a16b4647d826f271634f666c",
+        "accent": "#C19A5F",
+        "review": "Cetre risonanti e ritmi circolari incontrano l’elettronica ambientale.",
+        "curiosity": "È il terzo capitolo della serie Ambient di Brian Eno."
+      },
+      "source_url": "https://laraaji1.bandcamp.com/album/ambient-3-day-of-radiance?label=2256245618&tab=music",
+      "motivation": "Per una forma di ambient luminosa e acustica."
+    },
+    {
+      "album": {
+        "id": "low-things-we-lost-in-the-fire-2001",
+        "artist": "Low",
+        "title": "Things We Lost in the Fire",
+        "year": 2001,
+        "genre": "Slowcore, indie rock",
+        "spotify_url": "https://open.spotify.com/album/3YWmAFuOtr9YIDdqJ2Gius",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02b55352581f8eeade34f70f6b",
+        "accent": "#B59A72",
+        "review": "Armonie vocali e tempi rallentati amplificano ogni piccolo dettaglio.",
+        "curiosity": "Fu registrato da Steve Albini agli Electrical Audio di Chicago."
+      },
+      "source_url": "https://megamart.subpop.com/products/low_things-we-lost-in-the-fire",
+      "motivation": "Per approfondire il rock intimista e lo slowcore."
+    },
+    {
+      "album": {
+        "id": "haruomi-hosono-philharmony-1982",
+        "artist": "Haruomi Hosono",
+        "title": "Philharmony",
+        "year": 1982,
+        "genre": "Elettronica giapponese, art pop",
+        "spotify_url": "https://open.spotify.com/album/2hww6ALEJE8sKj9oCkTS5n",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0273681b6455c1f7112b7a3854",
+        "accent": "#C18D72",
+        "review": "Campionamenti, minimalismo e pop digitale convivono in forme impreviste.",
+        "curiosity": "Contiene una rilettura di Funiculì funiculà."
+      },
+      "source_url": "https://www.factmag.com/2015/01/22/the-essential-yellow-magic-orchestra/",
+      "motivation": "Per scoprire l’anima più sperimentale di Haruomi Hosono."
+    },
+    {
+      "album": {
+        "id": "bohren-der-club-of-gore-sunset-mission-2000",
+        "artist": "Bohren & der Club of Gore",
+        "title": "Sunset Mission",
+        "year": 2000,
+        "genre": "Dark jazz, dark ambient",
+        "spotify_url": "https://open.spotify.com/album/3CrWNG2oqbEBHKAqfZP6CO",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02dff281d0dd9248c4b3e55a6b",
+        "accent": "#927675",
+        "review": "Sax notturno, pianoforte e ritmi lenti evocano una città deserta.",
+        "curiosity": "È il primo album del gruppo con il sassofonista Christoph Clöser."
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Sunset_Mission",
+      "motivation": "Per un ascolto notturno fra jazz e ambient."
+    },
+    {
+      "album": {
+        "id": "the-cure-disintegration-1989",
+        "artist": "The Cure",
+        "title": "Disintegration",
+        "year": 1989,
+        "genre": "Gothic rock, post-punk",
+        "spotify_url": "https://open.spotify.com/album/6DZNOsLXIU2zOQfQDwDpIS",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02858ed9e2832801189187391a",
+        "accent": "#819D80",
+        "review": "Chitarre stratificate e tastiere creano un universo oscuro e romantico.",
+        "curiosity": "Plainsong apre il disco con una lunga introduzione strumentale."
+      },
+      "source_url": "https://www.ondarock.it/recensioni/pietremiliari/cure_disintegration/",
+      "motivation": "Per esplorare il lato atmosferico del post-punk."
+    },
+    {
+      "album": {
+        "id": "tim-hecker-ravedeath-1972-2011",
+        "artist": "Tim Hecker",
+        "title": "Ravedeath, 1972",
+        "year": 2011,
+        "genre": "Ambient, drone, elettroacustica",
+        "spotify_url": "https://open.spotify.com/album/6Iu8toVsvCc3I4INxYiVIy",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02dd3e6ebb68966851e511f350",
+        "accent": "#A1A096",
+        "review": "Organo, droni e distorsioni trasformano il suono in materia fisica.",
+        "curiosity": "Le registrazioni usarono un organo in una chiesa di Reykjavík."
+      },
+      "source_url": "https://exclaim.ca/music/article/tim_hecker_talks_ravedeath_1972",
+      "motivation": "Per il confine fra ambient e sperimentazione sonora."
+    },
+    {
+      "album": {
+        "id": "nick-drake-pink-moon-1972",
+        "artist": "Nick Drake",
+        "title": "Pink Moon",
+        "year": 1972,
+        "genre": "Folk, cantautorato",
+        "spotify_url": "https://open.spotify.com/album/5mwOo1zikswhmfHvtqVSXg",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02e369195caf5d169bf5e9eafc",
+        "accent": "#D6A886",
+        "review": "Chitarra acustica e voce nuda creano un disco di rara intimità.",
+        "curiosity": "La sola sovraincisione di piano è nel brano Pink Moon."
+      },
+      "source_url": "https://nickdrake.islandrecords.co.uk/collections/pink-moon/products/pink-moon-cd",
+      "motivation": "Per riscoprire la forza della scrittura essenziale."
+    },
+    {
+      "album": {
+        "id": "yellow-magic-orchestra-solid-state-survivor-1979",
+        "artist": "Yellow Magic Orchestra",
+        "title": "Solid State Survivor",
+        "year": 1979,
+        "genre": "Synth pop, techno pop",
+        "spotify_url": "https://open.spotify.com/album/5z480Ywi9Hn3EQV8N4UwEN",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0251cb993ff351cd7eb2bde442",
+        "accent": "#CCB15D",
+        "review": "Synth e ritmi disco anticipano un pop elettronico globale e giocoso.",
+        "curiosity": "Include una versione di Day Tripper dei Beatles."
+      },
+      "source_url": "https://www.allmusic.com/album/r181170",
+      "motivation": "Per seguire l’elettronica giapponese verso il pop moderno."
+    },
+    {
+      "album": {
+        "id": "yo-la-tengo-i-can-hear-the-heart-beating-as-one-1997",
+        "artist": "Yo La Tengo",
+        "title": "I Can Hear the Heart Beating as One",
+        "year": 1997,
+        "genre": "Indie rock, noise pop",
+        "spotify_url": "https://open.spotify.com/album/3V18DIKvRuwdxc2LE4wuac",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e021f00d48ee488c62bc46d2418",
+        "accent": "#D5A76D",
+        "review": "Un intreccio di pop, feedback, bossa nova e lunghe derive strumentali.",
+        "curiosity": "Little Honda è una reinterpretazione dei Beach Boys."
+      },
+      "source_url": "https://music.apple.com/us/album/i-can-hear-the-heart-beating-as-one/1589242975",
+      "motivation": "Per la capacità dell’indie rock di attraversare generi diversi."
+    },
+    {
+      "album": {
+        "id": "brian-eno-ambient-1-music-for-airports-1978",
+        "artist": "Brian Eno",
+        "title": "Ambient 1: Music for Airports",
+        "year": 1978,
+        "genre": "Ambient, minimalismo",
+        "spotify_url": "https://open.spotify.com/album/063f8Ej8rLVTz9KkjQKEMa",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0237a379ca6520eaf191de6ff2",
+        "accent": "#8DA6A8",
+        "review": "Loop di piano e voci si sovrappongono in paesaggi sonori distesi.",
+        "curiosity": "Fu il primo disco della serie Ambient di Brian Eno."
+      },
+      "source_url": "https://music.apple.com/us/album/ambient-1-music-for-airports/724435863",
+      "motivation": "Per riscoprire uno dei manifesti dell'ascolto ambientale."
+    },
+    {
+      "album": {
+        "id": "arooj-aftab-vulture-prince-2021",
+        "artist": "Arooj Aftab",
+        "title": "Vulture Prince",
+        "year": 2021,
+        "genre": "Jazz, folk, ambient",
+        "spotify_url": "https://open.spotify.com/album/6HrBTi1F76h7mJuQDHEijH",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02fd247739c6b3bb01aec1c689",
+        "accent": "#AD8D71",
+        "review": "Voce sospesa e arrangiamenti essenziali intrecciano jazz e poesia.",
+        "curiosity": "Il disco è dedicato al fratello dell’artista, Maher."
+      },
+      "source_url": "https://pitchfork.com/reviews/albums/arooj-aftab-vulture-prince/",
+      "motivation": "Per scoprire il dialogo fra ghazal, jazz e musica contemporanea."
+    },
+    {
+      "album": {
+        "id": "autechre-amber-1994",
+        "artist": "Autechre",
+        "title": "Amber",
+        "year": 1994,
+        "genre": "IDM, ambient techno",
+        "spotify_url": "https://open.spotify.com/album/1brMCJ3wB9KNzAANIKJf32",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0233411ff5d74ae290a12fdc44",
+        "accent": "#BD8E6B",
+        "review": "Ritmi geometrici e timbri fluidi aprono spazi elettronici astratti.",
+        "curiosity": "Amber è il secondo album in studio degli Autechre."
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Amber_%28Autechre_album%29",
+      "motivation": "Per seguire gli sviluppi della scena IDM britannica."
+    },
+    {
+      "album": {
+        "id": "the-velvet-underground-the-velvet-underground-nico-1967",
+        "artist": "The Velvet Underground",
+        "title": "The Velvet Underground & Nico",
+        "year": 1967,
+        "genre": "Art rock, proto-punk",
+        "spotify_url": "https://open.spotify.com/album/4xwx0x7k6c5VuThz5qVqmV",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0298260c528e6eec9dd431c1d7",
+        "accent": "#E0BD50",
+        "review": "Canzoni delicate, droni e rumore convivono in un esordio radicale.",
+        "curiosity": "La copertina con la banana fu ideata da Andy Warhol."
+      },
+      "source_url": "https://www.warhol.org/exhibition/the-velvet-underground-nico-scepter-studio-sessions/",
+      "motivation": "Per tornare alle radici dell’art rock e dell’underground."
+    },
+    {
+      "album": {
+        "id": "kali-malone-the-sacrificial-code-2019",
+        "artist": "Kali Malone",
+        "title": "The Sacrificial Code",
+        "year": 2019,
+        "genre": "Drone, minimalismo, ambient",
+        "spotify_url": "https://open.spotify.com/album/5Hyb3LlbP8DIVP4zsMOwlw",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02693717fecba1c24f4f589a79",
+        "accent": "#A08D78",
+        "review": "Organi e lunghe risonanze mettono a fuoco microscopici cambiamenti.",
+        "curiosity": "L’edizione del 2019 include registrazioni dal vivo nella Hagakyrka."
+      },
+      "source_url": "https://kalimalone.bandcamp.com/album/the-sacrificial-code-2019-edition",
+      "motivation": "Per un ascolto lento, concentrato sul timbro e sulla durata."
+    },
+    {
+      "album": {
+        "id": "hiroshi-yoshimura-surround-1986",
+        "artist": "Hiroshi Yoshimura",
+        "title": "Surround",
+        "year": 1986,
+        "genre": "Ambient giapponese, kankyō ongaku",
+        "spotify_url": "https://open.spotify.com/album/1rnwK12BYEZDg4XWZEp98V",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e0298cef4347c2a63acbb7268f6",
+        "accent": "#7A9B95",
+        "review": "Sintetizzatori discreti si inseriscono nello spazio domestico con grazia.",
+        "curiosity": "Fu commissionato dal costruttore giapponese Misawa Homes."
+      },
+      "source_url": "https://hiroshi-yoshimura.bandcamp.com/album/surround?t=2",
+      "motivation": "Per vivere l’ambient come parte del paesaggio quotidiano."
+    },
+    {
+      "album": {
+        "id": "deerhunter-halcyon-digest-2010",
+        "artist": "Deerhunter",
+        "title": "Halcyon Digest",
+        "year": 2010,
+        "genre": "Indie rock, dream pop",
+        "spotify_url": "https://open.spotify.com/album/3a3Yp0PRguSTH3dBOeWRyZ",
+        "cover_url": "https://i.scdn.co/image/ab67616d00001e02d309cdaf6a4b22a4d80ef343",
+        "accent": "#93918E",
+        "review": "Melodie nostalgiche e chitarre velate raccontano la memoria musicale.",
+        "curiosity": "Alla produzione del disco lavorò Ben Allen."
+      },
+      "source_url": "https://pitchfork.com/reviews/albums/14681-halcyon-digest/",
+      "motivation": "Per scoprire il lato più delicato del rock indipendente degli anni Dieci."
+    }
+  ]
+}
